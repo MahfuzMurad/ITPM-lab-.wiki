@@ -1,15 +1,15 @@
 # **Chapter 1**
 
-**# Introduction**
+#** Introduction**
 
-**## 1.1 Purpose**
+##** 1.1 Purpose**
 
 The purpose of this document is to present a detailed description of the Tourism management System. It will
 explain the purpose and features of the system, the interfaces of the system, what the system will do, the
 constraints under which it must operate and how the system will react to external stimuli. This document is
 intended for both the stakeholders and the developers of the system.
 
-**## 1.2 Project Scope**
+##** 1.2 Project Scope**
 
 The Tourism Management System project is an implementation of a managing Tourism website which helps
 the customers to search the availability of various tourist places and prices of various hotel rooms in particular
@@ -19,13 +19,13 @@ administrator of the website, by adding, deleting or modifying the customer deta
 In general, this website would be designed to perform like any other Tourist management website available
 online .
 
-**## 1.3 Intended Audience**
+##** 1.3 Intended Audience**
 
 Developer, tester, and administrators will have access to this SRS. Hotel staff will use this system for updating
 their information in the database. Tourists information will also be stored in the system. Admin uses this to
 monitor expenses.
 
-**## 1.4 Risk Definition**
+##** 1.4 Risk Definition**
 
 -It should maintain database of the project and its tourists and hotels. If there is any changes or update in
 the information it should be dealt nicely.
@@ -36,9 +36,9 @@ periods.
 
 # **Chapter 2**
 
-**# Overall Description**
+#** Overall Description**
 
-**## 2.1 Product Functions**
+##** 2.1 Product Functions**
 
 Thus this system like a self-containing shell, that covers all the major aspects in the computerization of tourist
 agency. Some tasks are described in detail :
@@ -50,27 +50,27 @@ Billing: Once the Customer makes the booking or reservation, Bill will be genera
 has to be paid on the spot itself.
 Report Generation: Details about the locations, hotels in that location and final report on the journey fare.
 
-**## 2.2 User Classes and Characteristics**
+##** 2.2 User Classes and Characteristics**
 
 Customer: The one who uses the system. For which the system is created.
 Manager: The one who manages the system, provide details to the customers
 Administrator: The one who operates the system , modifies ,add or delete the customer records in databases.
 
-**## 2.3 Operating Environment**
+##** 2.3 Operating Environment**
 
 Platform: Javascript/ Python/ Django.
 Operating System: Any system that supports a modern web browser. For this project, we are using windows10.
 Software: PyCharm, Atom, Django Framework.
 Database Configuration: SQL for Database
 
-**## 2.4 Constraints**
+##** 2.4 Constraints**
 
 • The developed system must work in both window, macOS and Linux.
 • The implementation language must be in Python.
 • This problem must be solved in 2 months with the given amount.
 • User’s current training/education level must be given.
 
-**## 2.5 Assumptions**
+##** 2.5 Assumptions**
 
 • The users can understand English/Bengali language.
 • The users have moderate laptop or desktop and updated software.
@@ -80,11 +80,11 @@ depends on the RAM and ROM amount and data transmission speed.
 • Users have some basic ideas of operating this kind of software.
 
 
-**# Chapter 3**
+#** Chapter 3**
 
-**# Requirements**
+#** Requirements**
 
-**## 3.1 Functional Requirements**
+##** 3.1 Functional Requirements**
 
 Customer module:
 There are two types of users. Visitors to the site and Tourists. The user module has the following sub divisions.
@@ -112,9 +112,9 @@ clients, cancellation of a client permit, client login, and security checking ar
 data are considered here.
 4. Advertisements: The clients can advertise here .The functionality is developed and executed in this module
 
-**## 3.2 Non Functional Requirements**
+##** 3.2 Non Functional Requirements**
 
-**### 3.2.1 Performance Requirements**
+###** 3.2.1 Performance Requirements**
 
 The Tourism management System application should be able to respond to the queries submitted by the
 customer without much delay. When a user searches for a tour location, the application should not take much
@@ -124,7 +124,7 @@ for any particular data. Since the Online tourism websites have much traffic, th
 logon to the system using high speed internet. Most of the requests sent to the application should be answered
 in less than 5 seconds.
 
-**### 3.2.2 Security Requirements**
+###** 3.2.2 Security Requirements**
 
 It must be ensured that access will be provided to the authorized persons through user ID and password.
 Network security will be provided by the use of firewalls. Checks can be performed at regular internals to
@@ -140,9 +140,11 @@ distributed architecture.
 Portable: Our product will be portable to carry and will run in any machine provided it runs a Windows
 Operating System.
 
-**# Appendix A**
+#** Appendices**
 
-**# Glossary**
+#** Appendix A**
+
+#** Glossary**
 
 Term their definitions are listed below.
 Active Article:The document that is tracked by the system; it is a narrative that is planned to be posted to
