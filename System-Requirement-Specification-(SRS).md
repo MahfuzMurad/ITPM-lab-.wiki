@@ -80,7 +80,7 @@ depends on the RAM and ROM amount and data transmission speed.
 • Users have some basic ideas of operating this kind of software.
 
 
-#** Chapter 3**
+# **Chapter 3**
 
 #** Requirements**
 
@@ -140,7 +140,7 @@ distributed architecture.
 Portable: Our product will be portable to carry and will run in any machine provided it runs a Windows
 Operating System.
 
-#** Appendices**
+# **Appendices**
 
 #** Appendix A**
 
